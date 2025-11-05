@@ -1,0 +1,26 @@
+{
+  "poll_interval": 60,
+  "logz": {
+    "token": "eiQurGHRtevYdHEPjZqknazJXfcOhaxh",
+    "host": "listener-uk.logz.io"
+  },
+  "sources": [
+    {
+      "type": "weather_api",
+      "name": "openweathermap",
+      "api_key": "9e4b2951ae3cb365e3699150cacb64c6",
+      "cities": ["Berlin", "Sydney"]
+    },
+    {
+      "type": "weather_api",
+      "name": "weatherapi",
+      "api_key": "72a785f1359f4c7f9db54532250511",
+      "cities": ["Berlin", "Sydney"]
+    },
+    {
+      "type": "csv_file",
+      "name": "local_csv",
+      "path": "./weather_data.csv"
+    }
+  ]
+}
